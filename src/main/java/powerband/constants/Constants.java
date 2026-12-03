@@ -76,8 +76,8 @@ public final class Constants {
 
     // ===================== Control PlayStation (calibrar con JInputGamepadReader.main) =====================
     public static final long GAMEPAD_POLL_MS = 10;
-    public static final int[] GAMEPAD_NOTE_BUTTONS = {0, 1, 2, 3, 4, 5, 6, 7};
-    public static final int GAMEPAD_MINOR_BUTTON = 10;// mantenido = acorde menor
+public static final int[] GAMEPAD_NOTE_BUTTONS = {0, 1, 2, 3, 5, 6, 7, 9};
+public static final int GAMEPAD_MINOR_BUTTON = 4; // L1,  mantenido = acorde menor
     public static final int[] SCALE = {0, 2, 4, 5, 7, 9, 11, 12};// Do mayor
     public static final int GAMEPAD_BASE_NOTE = 48;
     public static final int GAMEPAD_NOTE_MS = 1_500;
@@ -136,6 +136,7 @@ public final class Constants {
     public static final String FAILED = "Instrumento NO disponible: ";
     public static final String ERROR = "Error: ";
     public static final String STARTUP_MESSAGE = "Power Band";
+    public static final String CALIBRATION_LINE = "%s = %s%n";
     public static final String CALIBRATION_DEVICE = "Dispositivo: tipo=%s nombre=\"%s\" componentes=%d botones=%d%n";
     public static final String CALIBRATION_PICKED = "Usando: %s%n";
     public static final String CALIBRATION_EVENT = "  [%s] %s = %.2f%n";
