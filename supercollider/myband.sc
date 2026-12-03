@@ -163,5 +163,8 @@
 };
 )
 
+Server.killAll;
+
 ~myband.load;
+4
 ~myband.test;
